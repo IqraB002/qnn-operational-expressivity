@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+# fresh outputs written to the repo root by the scripts
+/figure4_data.json
+/fig4_phase_diagram.pdf
+/fig4_phase_diagram.png
+/robustness_results.txt

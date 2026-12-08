@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the accompanying paper."
+title: "QNN operational expressivity: numerical companion code"
+type: software
+license: MIT
+repository-code: "https://github.com/IqraB002/qnn-operational-expressivity"
+version: "1.0.0"
+date-released: "2026-11-14"
+authors:
+  - family-names: Bashir
+    given-names: Iqra
+  - family-names: Behera
+    given-names: Bikash K.
+  - family-names: Ibrahim
+    given-names: Muhammad
+  - family-names: Sergioli
+    given-names: Giuseppe
+  - family-names: Giuntini
+    given-names: Roberto
+preferred-citation:
+  type: article
+  title: "Perspective: From Geometric Capacity to Operational Capability — Rethinking Expressivity Metrics for Quantum Neural Networks"
+  year: 2026
+  authors:
+    - family-names: Bashir
+      given-names: Iqra
+    - family-names: Behera
+      given-names: Bikash K.
+    - family-names: Ibrahim
+      given-names: Muhammad
+    - family-names: Sergioli
+      given-names: Giuseppe
+    - family-names: Giuntini
+      given-names: Roberto
